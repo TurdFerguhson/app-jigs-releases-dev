@@ -11,10 +11,11 @@
   },
   "crm_jig": {
    "api": 6,
-   "file": "crm-jig-1.2.4.zip",
+   "file": "crm-jig-1.2.5-dev.148.zip",
    "name": "CRM",
-   "sha256": "33f2696e1f7ce587c22d2c95e08a0c83e58b0dcc800e88303260e4a2744ad698",
-   "version": "1.2.4"
+   "sha256": "6072979139da472551204eb80dddb21d309b36131aca53ffd1de9ae08d4238e1",
+   "source_sha256": "3a4b7b47b925c180c23c4e4a42349809ec179ff2ed83f6c8ef0039e8ce6c4863",
+   "version": "1.2.5-dev.148"
   },
   "documentation_jig": {
    "api": 3,
@@ -60,10 +61,11 @@
   },
   "proof_jig": {
    "api": 3,
-   "file": "proof-jig-1.5.2.zip",
+   "file": "proof-jig-1.6.0-dev.148.zip",
    "name": "Proofs",
-   "sha256": "d915b1243bd996234b1398e90ee3e557a81d07006252a7dbb5b48431424c853f",
-   "version": "1.5.2"
+   "sha256": "071ae476b5f8c60e332d17f17014f6fa57cd3deec388a73161fffa67b713679d",
+   "source_sha256": "f6a76d256920c72d6f62b568b1f6e3fb687681d735d356e530ef5b35a7415843",
+   "version": "1.6.0-dev.148"
   },
   "rental_jig": {
    "api": 6,
@@ -96,6 +98,6 @@
    "version": "1.0.1"
   }
  },
- "signature": "9Qdk7jSMJdQ0X3TEjMBjbMURiPp84mtVflffE23i8vtohX/aU4qYPCwlyxtSzROWSBADJpzuuUPVBk9YRFuDBA==",
- "signed_at": "2026-12-22T21:18:41Z"
+ "signature": "O9jvQGplwkVeQU/bhT8O4v3ydlhK+qpBMjk50monBsZ1dvu/1CG1BjTdfUpAq13jFnbkoQJ/i+mCejhhMxOuBA==",
+ "signed_at": "2026-12-22T21:26:33Z"
 }
