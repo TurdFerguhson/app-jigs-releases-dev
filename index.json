@@ -4,111 +4,98 @@
  "plugins": {
   "ai_jig": {
    "api": 2,
-   "file": "ai-jig-1.7.7-dev.150.zip",
+   "file": "ai-jig-1.7.7.zip",
    "name": "AI Assistant",
-   "sha256": "c58a8cff3be7fb61c47564ea07078c800083501178ad0b000be0dd34d1cc3863",
-   "source_sha256": "37ba9aae2abdcdada82ae94468bc96b0af37811b6946cbe1ef0f3b4d80be3711",
-   "version": "1.7.7-dev.150"
+   "sha256": "37ba9aae2abdcdada82ae94468bc96b0af37811b6946cbe1ef0f3b4d80be3711",
+   "version": "1.7.7"
   },
   "crm_jig": {
    "api": 6,
-   "file": "crm-jig-1.2.5-dev.150.zip",
+   "file": "crm-jig-1.2.5.zip",
    "name": "CRM",
-   "sha256": "2c623551cbcebe44198afbda70d91211644274934e5796327a5b77f478bf3d0b",
-   "source_sha256": "e9839676af322518d6072442f51504673c4883fb0bf7b0ce0a2e96bb940cb300",
-   "version": "1.2.5-dev.150"
+   "sha256": "e9839676af322518d6072442f51504673c4883fb0bf7b0ce0a2e96bb940cb300",
+   "version": "1.2.5"
   },
   "documentation_jig": {
    "api": 3,
-   "file": "documentation-jig-1.1.2-dev.150.zip",
+   "file": "documentation-jig-1.1.2.zip",
    "name": "Documentation",
-   "sha256": "4e1bc962c8a4e334e351265241756e99eb33287f6d87fdf4f94d587e04c9bf76",
-   "source_sha256": "6a58f3aca4c749c3e276183d427469806241f2894e610d8576ce58b89d2720d8",
-   "version": "1.1.2-dev.150"
+   "sha256": "6a58f3aca4c749c3e276183d427469806241f2894e610d8576ce58b89d2720d8",
+   "version": "1.1.2"
   },
   "label_jig": {
    "api": 3,
-   "file": "label-jig-1.1.4-dev.150.zip",
+   "file": "label-jig-1.1.4.zip",
    "name": "Label Maker",
-   "sha256": "7ff34ab48e8a6ae345ac7df4afc3946acad4341a2d5a1711b47d33d6bbba60fb",
-   "source_sha256": "31deaacf7505dc71b04e7d93e0dadb8e557824f56241e22b6e259795a9d315b1",
-   "version": "1.1.4-dev.150"
+   "sha256": "31deaacf7505dc71b04e7d93e0dadb8e557824f56241e22b6e259795a9d315b1",
+   "version": "1.1.4"
   },
   "laser_jig": {
    "api": 3,
-   "file": "laser-jig-1.6.3-dev.150.zip",
+   "file": "laser-jig-1.6.3.zip",
    "name": "Laser",
-   "sha256": "611fd0e412a98499ea16b2eca54177af9fadf92a4654ef293670145a3e715c2d",
-   "source_sha256": "66734955c34510c72a244ee49bdd146dac244d63d70b88686bfb538bff00276a",
-   "version": "1.6.3-dev.150"
+   "sha256": "66734955c34510c72a244ee49bdd146dac244d63d70b88686bfb538bff00276a",
+   "version": "1.6.3"
   },
   "maintenance_jig": {
    "api": 4,
-   "file": "maintenance-jig-1.5.2-dev.150.zip",
+   "file": "maintenance-jig-1.5.2.zip",
    "name": "Maintenance",
-   "sha256": "25cf0cad5d5df25d9914f1f1f5022d0828c2829fb6b6ec54ac7b2e1e4c75d595",
-   "source_sha256": "73f6bb73228519f0cd81a7281353580c18db167e44d423da044bcbbdff32aec5",
-   "version": "1.5.2-dev.150"
+   "sha256": "73f6bb73228519f0cd81a7281353580c18db167e44d423da044bcbbdff32aec5",
+   "version": "1.5.2"
   },
   "payment_jig": {
    "api": 5,
-   "file": "payment-jig-1.3.4-dev.150.zip",
+   "file": "payment-jig-1.3.4.zip",
    "name": "Payments",
-   "sha256": "281994092c0835874622766581b832211ecc5aecffb3420f8df9c16b06424a17",
-   "source_sha256": "4d678ead9b1826073bb4983ff4194afd0cd99af793930b6e10a1fa25e1198535",
-   "version": "1.3.4-dev.150"
+   "sha256": "4d678ead9b1826073bb4983ff4194afd0cd99af793930b6e10a1fa25e1198535",
+   "version": "1.3.4"
   },
   "printing_jig": {
    "api": 2,
-   "file": "3d-printing-jig-1.8.3-dev.150.zip",
+   "file": "3d-printing-jig-1.8.3.zip",
    "name": "3D Printing",
-   "sha256": "4ed53cb2dcc5b52372328fe930defdf9947c55595dbb6f37490df243af198cea",
-   "source_sha256": "bf163f083e7f20a2c33bb14887dd2bca3a2a31fda389c86d54d3f02086043340",
-   "version": "1.8.3-dev.150"
+   "sha256": "bf163f083e7f20a2c33bb14887dd2bca3a2a31fda389c86d54d3f02086043340",
+   "version": "1.8.3"
   },
   "proof_jig": {
    "api": 3,
-   "file": "proof-jig-1.6.1-dev.150.zip",
+   "file": "proof-jig-1.6.1.zip",
    "name": "Proofs",
-   "sha256": "4cfec772487b60bf0723c106b003abb1e220112fba4c2269aaf52b171490c306",
-   "source_sha256": "68710da30db040bf7bc7724746e1b6e0e2c6eab3e426834270933d860fb2f86e",
-   "version": "1.6.1-dev.150"
+   "sha256": "68710da30db040bf7bc7724746e1b6e0e2c6eab3e426834270933d860fb2f86e",
+   "version": "1.6.1"
   },
   "rental_jig": {
    "api": 6,
-   "file": "rental-jig-1.22.3-dev.150.zip",
+   "file": "rental-jig-1.22.3.zip",
    "name": "Rentals",
-   "sha256": "88be207b1f94cd64442e19a1c2531000d4a0f4a154844abc28e963a57f86d5d9",
-   "source_sha256": "6c0ec7948b194f1f0ae969d80024afcdc750f1eec905cf572f6c15e0804bf953",
-   "version": "1.22.3-dev.150"
+   "sha256": "6c0ec7948b194f1f0ae969d80024afcdc750f1eec905cf572f6c15e0804bf953",
+   "version": "1.22.3"
   },
   "request_jig": {
    "api": 7,
-   "file": "request-jig-1.0.2-dev.150.zip",
+   "file": "request-jig-1.0.2.zip",
    "min_host": 340,
    "name": "Order Requests",
-   "sha256": "b06fa3fa15c9c72dd0b8abe47751083b9769aad3d95a6793b517cc0389975e8c",
-   "source_sha256": "46fc08bc36f4b2a51ca47950c90e1baf7ab25cc1bb93f9280ce561c3d2c98ed8",
-   "version": "1.0.2-dev.150"
+   "sha256": "46fc08bc36f4b2a51ca47950c90e1baf7ab25cc1bb93f9280ce561c3d2c98ed8",
+   "version": "1.0.2"
   },
   "scheduling_jig": {
    "api": 3,
-   "file": "scheduling-jig-1.10.2-dev.150.zip",
+   "file": "scheduling-jig-1.10.2.zip",
    "name": "Scheduling",
-   "sha256": "6bc7acdbf17779c59afff68941330c9f590c91373c72ad7b99fa72601ce8a1a0",
-   "source_sha256": "b71f21431e71df7132f6dfcc6284405a481d23f0e8d6db659620797d01929f07",
-   "version": "1.10.2-dev.150"
+   "sha256": "b71f21431e71df7132f6dfcc6284405a481d23f0e8d6db659620797d01929f07",
+   "version": "1.10.2"
   },
   "status_email_jig": {
    "api": 7,
-   "file": "status-email-jig-1.0.2-dev.150.zip",
+   "file": "status-email-jig-1.0.2.zip",
    "min_host": 340,
    "name": "Status Emails",
-   "sha256": "f9576b24c73494e56ccdee1c8781253eedb42cdca7c41110ab1e2efc62bbb152",
-   "source_sha256": "9236b1fac8357f0d7f26f17dbdcb1e6b24c36345f7d7ccbad7a1476c62d7165b",
-   "version": "1.0.2-dev.150"
+   "sha256": "9236b1fac8357f0d7f26f17dbdcb1e6b24c36345f7d7ccbad7a1476c62d7165b",
+   "version": "1.0.2"
   }
  },
- "signature": "LS6dTtioBkRFU5DR+7sCIONwz4Zz9gFvtWE777gw2FnSu2Ojg2nnNkjPlLT5Yupqm94q9RxQFG9gp1M/tYkIBg==",
- "signed_at": "2026-12-23T04:31:42Z"
+ "signature": "svJvWrnLI+JYR0MRDDprxOWbg3aMXVINcZ+gwApOCW5PVOJanPb0VDGGqidPw/Mzv5+xlm5axImQ1D3S8tjHBg==",
+ "signed_at": "2026-12-23T04:46:58Z"
 }
