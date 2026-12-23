@@ -4,19 +4,17 @@
  "plugins": {
   "ai_jig": {
    "api": 2,
-   "file": "ai-jig-1.7.8-dev.152.zip",
+   "file": "ai-jig-1.7.8.zip",
    "name": "AI Assistant",
-   "sha256": "bdc108dae9ec9c54ff224a3d1e2fbbe95695b67c7bb188f93fd1c1ca2d7d4e72",
-   "source_sha256": "819bcea456f4c1d4348831023c56c38d88d0245b4d11b42a279b1e04faf8b53d",
-   "version": "1.7.8-dev.152"
+   "sha256": "819bcea456f4c1d4348831023c56c38d88d0245b4d11b42a279b1e04faf8b53d",
+   "version": "1.7.8"
   },
   "crm_jig": {
    "api": 6,
-   "file": "crm-jig-1.2.6-dev.153.zip",
+   "file": "crm-jig-1.2.6.zip",
    "name": "CRM",
-   "sha256": "f044f55dc03e75df03e037598a8530f324c33bc19ae687e0148c5b944e7eb00a",
-   "source_sha256": "abf46c8324fa53fab93d1243efed23f6012ef2c72da01fd9dbbead87437d71cf",
-   "version": "1.2.6-dev.153"
+   "sha256": "abf46c8324fa53fab93d1243efed23f6012ef2c72da01fd9dbbead87437d71cf",
+   "version": "1.2.6"
   },
   "documentation_jig": {
    "api": 3,
@@ -76,20 +74,18 @@
   },
   "request_jig": {
    "api": 7,
-   "file": "request-jig-1.0.3-dev.153.zip",
+   "file": "request-jig-1.0.3.zip",
    "min_host": 340,
    "name": "Order Requests",
-   "sha256": "d8610dc9c47cc65fd336fefb7c754a3688455de301d15f4976cd75419a442819",
-   "source_sha256": "201b5152ab7bc29e5becaf4c14cb098932ac0f71864b6a3a08f8bd7f704af5f4",
-   "version": "1.0.3-dev.153"
+   "sha256": "201b5152ab7bc29e5becaf4c14cb098932ac0f71864b6a3a08f8bd7f704af5f4",
+   "version": "1.0.3"
   },
   "scheduling_jig": {
    "api": 3,
-   "file": "scheduling-jig-1.10.3-dev.152.zip",
+   "file": "scheduling-jig-1.10.3.zip",
    "name": "Scheduling",
-   "sha256": "b772b1cf627acecced6bce9ae41df552f324d3a5252ed97a22f8aecce6605877",
-   "source_sha256": "d4d1ae527ac545be93fa15867c06247f8c570583072665bf64b995585b3180ee",
-   "version": "1.10.3-dev.152"
+   "sha256": "d4d1ae527ac545be93fa15867c06247f8c570583072665bf64b995585b3180ee",
+   "version": "1.10.3"
   },
   "status_email_jig": {
    "api": 7,
@@ -100,6 +96,6 @@
    "version": "1.0.2"
   }
  },
- "signature": "pJmtec+/J4NQEh3wLil2H3CSmEMdIqIPx9guzDJjMs7RfU4QFuPDFGbMXjTXSdWzQB+RsuefSZ5BSMokBUlkBw==",
- "signed_at": "2026-12-23T18:20:06Z"
+ "signature": "i0+0//X8mTEaTGo+H8ZKcKT4Iayo3P6lKfFdEob4YnsAwwIFSxA9xrrKMafAZEhFfxxn3VeI8tiLOL26IWhsAw==",
+ "signed_at": "2026-12-23T19:07:47Z"
 }
