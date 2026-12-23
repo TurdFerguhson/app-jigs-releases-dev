@@ -4,10 +4,11 @@
  "plugins": {
   "ai_jig": {
    "api": 2,
-   "file": "ai-jig-1.7.7.zip",
+   "file": "ai-jig-1.7.8-dev.152.zip",
    "name": "AI Assistant",
-   "sha256": "37ba9aae2abdcdada82ae94468bc96b0af37811b6946cbe1ef0f3b4d80be3711",
-   "version": "1.7.7"
+   "sha256": "bdc108dae9ec9c54ff224a3d1e2fbbe95695b67c7bb188f93fd1c1ca2d7d4e72",
+   "source_sha256": "819bcea456f4c1d4348831023c56c38d88d0245b4d11b42a279b1e04faf8b53d",
+   "version": "1.7.8-dev.152"
   },
   "crm_jig": {
    "api": 6,
@@ -74,18 +75,20 @@
   },
   "request_jig": {
    "api": 7,
-   "file": "request-jig-1.0.2.zip",
+   "file": "request-jig-1.0.3-dev.152.zip",
    "min_host": 340,
    "name": "Order Requests",
-   "sha256": "46fc08bc36f4b2a51ca47950c90e1baf7ab25cc1bb93f9280ce561c3d2c98ed8",
-   "version": "1.0.2"
+   "sha256": "616beb41a2f9884be92526d97c3396f0861b4a02c5b9e9682d00b9883c48436a",
+   "source_sha256": "07ea604d5a99ae64daa1f1b35fcc44448cf09c663d3ef3e3b936e7091f571f82",
+   "version": "1.0.3-dev.152"
   },
   "scheduling_jig": {
    "api": 3,
-   "file": "scheduling-jig-1.10.2.zip",
+   "file": "scheduling-jig-1.10.3-dev.152.zip",
    "name": "Scheduling",
-   "sha256": "b71f21431e71df7132f6dfcc6284405a481d23f0e8d6db659620797d01929f07",
-   "version": "1.10.2"
+   "sha256": "b772b1cf627acecced6bce9ae41df552f324d3a5252ed97a22f8aecce6605877",
+   "source_sha256": "d4d1ae527ac545be93fa15867c06247f8c570583072665bf64b995585b3180ee",
+   "version": "1.10.3-dev.152"
   },
   "status_email_jig": {
    "api": 7,
@@ -96,6 +99,6 @@
    "version": "1.0.2"
   }
  },
- "signature": "svJvWrnLI+JYR0MRDDprxOWbg3aMXVINcZ+gwApOCW5PVOJanPb0VDGGqidPw/Mzv5+xlm5axImQ1D3S8tjHBg==",
- "signed_at": "2026-12-23T04:46:58Z"
+ "signature": "Z1GVPFZrd9O8hXN9L8vgCnJoHr+RVpMZWzjpoZCqBEn7q+AyVcgFm1VXWJTOa3WYJNtHpyvoIGd7WCLtKkH0DQ==",
+ "signed_at": "2026-12-23T18:00:51Z"
 }
