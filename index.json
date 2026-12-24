@@ -11,12 +11,11 @@
   },
   "crm_jig": {
    "api": 6,
-   "file": "crm-jig-1.6.0-dev.193.zip",
+   "file": "crm-jig-1.6.0.zip",
    "min_host": 643,
    "name": "CRM",
-   "sha256": "c0bcaa3ecdfcb7a9d0e712e9f20b185bab300322b001f20b47f0cd928db00257",
-   "source_sha256": "ed2f3abc0e07b1e2d9c8a1ecb391f5981bde3e593cfc0bed1a6a2910490da20f",
-   "version": "1.6.0-dev.193"
+   "sha256": "ed2f3abc0e07b1e2d9c8a1ecb391f5981bde3e593cfc0bed1a6a2910490da20f",
+   "version": "1.6.0"
   },
   "documentation_jig": {
    "api": 3,
@@ -48,12 +47,11 @@
   },
   "payment_jig": {
    "api": 5,
-   "file": "payment-jig-1.7.0-dev.194.zip",
+   "file": "payment-jig-1.7.0.zip",
    "min_host": 638,
    "name": "Payments",
-   "sha256": "a755aa3f27ec58b0419eacdc31b792a3188cd343a787b0302e9c8911ca13123f",
-   "source_sha256": "dc9b591f88dc1ea43cba4ba497dc20a1f93f496eff092ba7a3a53184dff0b192",
-   "version": "1.7.0-dev.194"
+   "sha256": "dc9b591f88dc1ea43cba4ba497dc20a1f93f496eff092ba7a3a53184dff0b192",
+   "version": "1.7.0"
   },
   "printing_jig": {
    "api": 2,
@@ -100,6 +98,6 @@
    "version": "1.0.3"
   }
  },
- "signature": "Y5WXDhbhIgCkI0G0ew+N/RxPT2TWXjUdwTVtI7ArE58sNiuVEMByxMOyDonCu/+EMQF7mEbZJSDkCkASjdV4Dg==",
- "signed_at": "2026-12-24T21:25:08Z"
+ "signature": "IwvGC9sT6voaNL+CWF0TNzFiKjEjT8w3rgTstGMBp7twY9Ve2paBjLTZXaS/lYI6C0JkQ3gih7ZFF41i9rrdCA==",
+ "signed_at": "2026-12-24T23:19:43Z"
 }
