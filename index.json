@@ -47,12 +47,11 @@
   },
   "payment_jig": {
    "api": 5,
-   "file": "payment-jig-1.8.0-dev.197.zip",
+   "file": "payment-jig-1.8.0.zip",
    "min_host": 638,
    "name": "Payments",
-   "sha256": "a774398fd91b8c67aa33dacbbc988dcd81ab0d9f39d0a4982e87773f559f085a",
-   "source_sha256": "7daaabae23dca8e352f941ceae97edbf984bd4c28b17119db4ff05305b3c401f",
-   "version": "1.8.0-dev.197"
+   "sha256": "7daaabae23dca8e352f941ceae97edbf984bd4c28b17119db4ff05305b3c401f",
+   "version": "1.8.0"
   },
   "printing_jig": {
    "api": 2,
@@ -99,6 +98,6 @@
    "version": "1.0.3"
   }
  },
- "signature": "y/497DVZGazfgKX+rC7AC4rhhwmAN0wigLX1krwTH9UD8x+OdjRKOI++kclkAz5XYJy+ykiu7Tni2b4Meo7iDA==",
- "signed_at": "2026-12-24T23:51:14Z"
+ "signature": "qTC6bkOaPBvWH+7PFYEgBz8SBr/OrOd1cinVxM/B3YxJNQVfcJw37JaaURdQJElRcP9ueQZmwcEGhLFCgbZsBg==",
+ "signed_at": "2026-12-25T00:50:36Z"
 }
