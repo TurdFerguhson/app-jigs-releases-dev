@@ -11,11 +11,12 @@
   },
   "crm_jig": {
    "api": 6,
-   "file": "crm-jig-1.6.0.zip",
-   "min_host": 643,
+   "file": "crm-jig-1.7.0-dev.199.zip",
+   "min_host": 647,
    "name": "CRM",
-   "sha256": "ed2f3abc0e07b1e2d9c8a1ecb391f5981bde3e593cfc0bed1a6a2910490da20f",
-   "version": "1.6.0"
+   "sha256": "bbda7a6dbb6a4ebfe012bf0959616cbf39c5d6ca6913635648a24d9e46b4bccf",
+   "source_sha256": "118b668c4702f2063d22fd7f6049594a5d1b63ad91b3139e859684dc0469d6e4",
+   "version": "1.7.0-dev.199"
   },
   "documentation_jig": {
    "api": 3,
@@ -76,11 +77,12 @@
   },
   "request_jig": {
    "api": 7,
-   "file": "request-jig-1.0.3.zip",
-   "min_host": 340,
+   "file": "request-jig-1.1.0-dev.199.zip",
+   "min_host": 647,
    "name": "Order Requests",
-   "sha256": "201b5152ab7bc29e5becaf4c14cb098932ac0f71864b6a3a08f8bd7f704af5f4",
-   "version": "1.0.3"
+   "sha256": "a1fb2b019a1f15499a9cf337cc6c7b168081da58c2354f98777b4a0301886637",
+   "source_sha256": "dd6c52da2b1e7c6bac0c2c9dbb069f480722dab80440dc42fad7b4c092c24a00",
+   "version": "1.1.0-dev.199"
   },
   "scheduling_jig": {
    "api": 3,
@@ -98,6 +100,6 @@
    "version": "1.0.3"
   }
  },
- "signature": "qTC6bkOaPBvWH+7PFYEgBz8SBr/OrOd1cinVxM/B3YxJNQVfcJw37JaaURdQJElRcP9ueQZmwcEGhLFCgbZsBg==",
- "signed_at": "2026-12-25T00:50:36Z"
+ "signature": "gL/dCGinsLIIJXPJSVS21fUrc90a1J05t+KVEWvn6VLG1tqdDBs3AXcOi0pr5Uzs8/+7q0rmMun1JlOND8FzCw==",
+ "signed_at": "2026-12-25T17:25:01Z"
 }
