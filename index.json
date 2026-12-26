@@ -11,12 +11,12 @@
   },
   "crm_jig": {
    "api": 6,
-   "file": "crm-jig-1.8.3-dev.210.zip",
+   "file": "crm-jig-1.8.4-dev.212.zip",
    "min_host": 647,
    "name": "CRM",
-   "sha256": "8227ed7530d5b6b9f3c4723c50aec760830850cc9865940cf1e1da6982f1a1f9",
-   "source_sha256": "05f260b0219ed17f9105b0e8d29359360d7c2e64b0c93d0a21e5b13e1ba54448",
-   "version": "1.8.3-dev.210"
+   "sha256": "d85ef238c697124b9b45bda3d440996b117674f7a69745db8111e5cbf5ae4b65",
+   "source_sha256": "887c3c6e991cd2959cd0e353335b8c3947ae9e5b8d105a5526db4512e7fa0696",
+   "version": "1.8.4-dev.212"
   },
   "documentation_jig": {
    "api": 3,
@@ -93,13 +93,14 @@
   },
   "status_email_jig": {
    "api": 7,
-   "file": "status-email-jig-1.0.3.zip",
+   "file": "status-email-jig-1.0.4-dev.212.zip",
    "min_host": 340,
    "name": "Status Emails",
-   "sha256": "d2f1f20e1c20e759f90f5cb5483270bef1f461d98459dd0cd47bbbb2a3dd3741",
-   "version": "1.0.3"
+   "sha256": "5bc4a098d74f9a48cdbc63c5b3ef0d31b42a0d400e3a2e920b9d812a762a4d7d",
+   "source_sha256": "f759ac5ea2571514a2d441e111a478adc6897262817963082a64c4fef9e7998f",
+   "version": "1.0.4-dev.212"
   }
  },
- "signature": "F/W0gM5gABcxEPwJrcZZATv5BcdqKtvDi3wx6fYwCe95alw/PFa8R5o89+cFixqvbCbfmb/NgM172Nzz3/8iBA==",
- "signed_at": "2026-12-26T15:58:56Z"
+ "signature": "qLupU4Wb1csH9gAOhMuEeP6bEoEnke9Qu3NdiowpRmClUHLaGisfxRipTw1iyKd9Rxs9gmZw/OR0g+3OJ0AfCw==",
+ "signed_at": "2026-12-26T16:03:12Z"
 }
