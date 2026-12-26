@@ -10,13 +10,16 @@
    "version": "1.7.8"
   },
   "crm_jig": {
-   "api": 6,
-   "file": "crm-jig-1.10.0-dev.225.zip",
-   "min_host": 686,
+   "api": 7,
+   "file": "crm-jig-1.11.0-dev.226.zip",
+   "min_host": 687,
    "name": "CRM",
-   "sha256": "f113ed55eb1af0dccb7951a1bbe3ef9664dfa4ef07cf7f1f0259a2032ee1d4d2",
-   "source_sha256": "184d291fd16e6ca2ef25630f670a28d7b6307af7b5d203f7d76c881c3f3935cc",
-   "version": "1.10.0-dev.225"
+   "replaces": [
+    "request_jig"
+   ],
+   "sha256": "8671efd0c3ae2989381307c73ebf4075746b7c6b5cf6f568e4c514d92dd32f04",
+   "source_sha256": "75d61bf329883007372241b2caa7a8de39d5e076da743e33d0c68ffddfc8d311",
+   "version": "1.11.0-dev.226"
   },
   "documentation_jig": {
    "api": 3,
@@ -76,15 +79,6 @@
    "source_sha256": "2555f00c9211a7b934dd7a824dc01fad3f7556e4643f7167134596fe979c5b1a",
    "version": "1.23.1-dev.220"
   },
-  "request_jig": {
-   "api": 7,
-   "file": "request-jig-1.1.4-dev.220.zip",
-   "min_host": 647,
-   "name": "Order Requests",
-   "sha256": "64809776897e2ad046b72b414411bbb32bd5e73eca22da5b478279aed08b935d",
-   "source_sha256": "9985f4b723a8cb3415bf64c754d8c427e778094e3d75b94e30a0ee07bf6ab5be",
-   "version": "1.1.4-dev.220"
-  },
   "scheduling_jig": {
    "api": 3,
    "file": "scheduling-jig-1.13.0-dev.224.zip",
@@ -95,14 +89,14 @@
   },
   "status_email_jig": {
    "api": 7,
-   "file": "status-email-jig-1.1.0-dev.225.zip",
+   "file": "status-email-jig-1.1.1-dev.226.zip",
    "min_host": 686,
    "name": "Status Emails",
-   "sha256": "159469693bbef9c5ad5c5243483ebf0e1dc2706203e86d80f94c59a5ab2e55e3",
-   "source_sha256": "2e3732c893abe3b12b32edbbfa3bfd1d0d8e28370e604b0e62a7685584cffdcb",
-   "version": "1.1.0-dev.225"
+   "sha256": "15396fa3f28a84884841a61176465817fde46815f8760220b6b8ff0b7badabd8",
+   "source_sha256": "4cd0212c17dcc6c39509386ac1e489693ff0e156e1c89209a36c0aaee555b65b",
+   "version": "1.1.1-dev.226"
   }
  },
- "signature": "NC65cSCrQEmxQEEHHUc7xjgnm6FhKmudc++i77fplxiGKczd+2K3E+2WDCS1TizesS76isEjG+NMQNRTA4y0Ag==",
- "signed_at": "2026-12-26T23:20:32Z"
+ "signature": "+hcWONmQkchr32PHMpu7l4oU14QWoaRopGhK4EGCGReAPZo9C0HexsyfXc8vhkis/kP4wE/r0R34zCJelSYjBQ==",
+ "signed_at": "2026-12-26T23:30:43Z"
 }
