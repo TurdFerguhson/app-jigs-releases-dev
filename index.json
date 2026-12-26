@@ -77,11 +77,12 @@
   },
   "request_jig": {
    "api": 7,
-   "file": "request-jig-1.1.0.zip",
+   "file": "request-jig-1.1.1-dev.203.zip",
    "min_host": 647,
    "name": "Order Requests",
-   "sha256": "dd6c52da2b1e7c6bac0c2c9dbb069f480722dab80440dc42fad7b4c092c24a00",
-   "version": "1.1.0"
+   "sha256": "a34084efd6c4ec05382aea0aa4896786e55d4af7f3fdcc4db3a9c72b41c01471",
+   "source_sha256": "2dff381c8a749aa80c125b4f8d21861ead8598d469941e4ef5b0b3785dc8552e",
+   "version": "1.1.1-dev.203"
   },
   "scheduling_jig": {
    "api": 3,
@@ -99,6 +100,6 @@
    "version": "1.0.3"
   }
  },
- "signature": "M46meGF5IWXS/4+1DirEyrBPUQ/s7uexspycEaJsPXhvKm5TOahy/QIkLPhHJngRdHDAoJ0lvbWSojtu7KJiDA==",
- "signed_at": "2026-12-26T01:52:10Z"
+ "signature": "+7/xWTIXg/NXpPbpl7YmZk7CX4L0pXt1GnzZLj+q5eWMgm26YUVhY/hq/iz6y20Ck4QGeRKp8d+Z2RdestU6Bw==",
+ "signed_at": "2026-12-26T01:57:36Z"
 }
