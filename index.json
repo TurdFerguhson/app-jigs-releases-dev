@@ -87,11 +87,11 @@
   },
   "scheduling_jig": {
    "api": 3,
-   "file": "scheduling-jig-1.12.0-dev.219.zip",
+   "file": "scheduling-jig-1.12.0-dev.221.zip",
    "name": "Scheduling",
-   "sha256": "2891a846e2501e9885329b4ca5cce9fc248c84ecca7f5683da557061e4cfea68",
-   "source_sha256": "dace940449e40afca114376023e01ff9bcd67f8addc7159446c773ef9d53c06c",
-   "version": "1.12.0-dev.219"
+   "sha256": "2f26ec42482973e8e2240d7049bde5a2d769e986068f2e0e5f91cad3a233e4d0",
+   "source_sha256": "39bbcf2fa80ee7dafc76aede6e2f066a44f3d2b3fb7302c759045b84492365e3",
+   "version": "1.12.0-dev.221"
   },
   "status_email_jig": {
    "api": 7,
@@ -102,6 +102,6 @@
    "version": "1.0.5"
   }
  },
- "signature": "bwN8Y5GlHo6cpSpXGq0GVby2ZUfaJDw0afT0IvgIWMpiegVgsbcMBpUihKoTTIUBXmwITOXa3rsFbWHviw1+CQ==",
- "signed_at": "2026-12-26T22:51:35Z"
+ "signature": "GLxdOIm833llMNbNR108OZ+eQAek/SWL1eLRRJBWdh8x2Xm1dHkmVm8KSmcMhu+J5JeEbuTKp9IE/KxHQWcWBQ==",
+ "signed_at": "2026-12-26T22:53:38Z"
 }
