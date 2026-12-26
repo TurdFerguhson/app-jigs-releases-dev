@@ -11,12 +11,11 @@
   },
   "crm_jig": {
    "api": 6,
-   "file": "crm-jig-1.9.0-dev.216.zip",
+   "file": "crm-jig-1.9.0.zip",
    "min_host": 647,
    "name": "CRM",
-   "sha256": "e2da6f100e6eafb305f11f00b6c0f57f1e4fd4e7aae04300c425eac4c70aa344",
-   "source_sha256": "3495e551d0a2957405425b5a3cfd1b86b03cc4b5d2375a4a0a7efc699795bff3",
-   "version": "1.9.0-dev.216"
+   "sha256": "3495e551d0a2957405425b5a3cfd1b86b03cc4b5d2375a4a0a7efc699795bff3",
+   "version": "1.9.0"
   },
   "documentation_jig": {
    "api": 3,
@@ -48,20 +47,18 @@
   },
   "payment_jig": {
    "api": 5,
-   "file": "payment-jig-1.8.1-dev.216.zip",
+   "file": "payment-jig-1.8.1.zip",
    "min_host": 638,
    "name": "Payments",
-   "sha256": "e0b9559684f5f1650563661a6e6518e96cd5029179edaa1f084d82faf3fe17ef",
-   "source_sha256": "9336761290578886a2887073beef21ce2e5c9bd330aa50ffb0800dec8fb0cf5b",
-   "version": "1.8.1-dev.216"
+   "sha256": "9336761290578886a2887073beef21ce2e5c9bd330aa50ffb0800dec8fb0cf5b",
+   "version": "1.8.1"
   },
   "printing_jig": {
    "api": 2,
-   "file": "3d-printing-jig-1.8.6-dev.217.zip",
+   "file": "3d-printing-jig-1.8.6.zip",
    "name": "3D Printing",
-   "sha256": "f8048490c05a4b3b04b404a3b31b4dcb2f8c60e949035746230ccd2e1623a72e",
-   "source_sha256": "725a7bd8d9ad7b9cc7cf559805d7d28ef34250b54b1f2ba4f5412a7fc4008056",
-   "version": "1.8.6-dev.217"
+   "sha256": "725a7bd8d9ad7b9cc7cf559805d7d28ef34250b54b1f2ba4f5412a7fc4008056",
+   "version": "1.8.6"
   },
   "proof_jig": {
    "api": 3,
@@ -79,12 +76,11 @@
   },
   "request_jig": {
    "api": 7,
-   "file": "request-jig-1.1.3-dev.216.zip",
+   "file": "request-jig-1.1.3.zip",
    "min_host": 647,
    "name": "Order Requests",
-   "sha256": "4ed8383442cd6e7a33d606a7c170677147105c601250cd4233aec6dcb2b670f5",
-   "source_sha256": "b7b9171a9adf4821f7d85e796655c05e9a905b033bf0e09232f9a03d4cd681a1",
-   "version": "1.1.3-dev.216"
+   "sha256": "b7b9171a9adf4821f7d85e796655c05e9a905b033bf0e09232f9a03d4cd681a1",
+   "version": "1.1.3"
   },
   "scheduling_jig": {
    "api": 3,
@@ -95,14 +91,13 @@
   },
   "status_email_jig": {
    "api": 7,
-   "file": "status-email-jig-1.0.5-dev.216.zip",
+   "file": "status-email-jig-1.0.5.zip",
    "min_host": 340,
    "name": "Status Emails",
-   "sha256": "7484909293c13c053fc756b6541b4946d92574171ca66ecadbc964782268065a",
-   "source_sha256": "47e8a98c35657a23fec544babe59f1c98faade46503f23846baa3bee8fd3b91d",
-   "version": "1.0.5-dev.216"
+   "sha256": "47e8a98c35657a23fec544babe59f1c98faade46503f23846baa3bee8fd3b91d",
+   "version": "1.0.5"
   }
  },
- "signature": "DM2jEfGtxSevFds0zA3bWqEf82NOi1nGXsoNmixaRzTdHR6ah4AeFH33NI9qHZdRr95/PJbW7D51g4V4nKhrDw==",
- "signed_at": "2026-12-26T22:43:04Z"
+ "signature": "X6i1UxHYR/J66q7SFlyOTOwgAkxcPQErcGzhBWLMs4hBAWe/4ZpqrXBSArKLjLpT0eeoM47a6TE3DqlY0QXnBw==",
+ "signed_at": "2026-12-26T22:48:57Z"
 }
