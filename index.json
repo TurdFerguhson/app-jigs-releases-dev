@@ -11,14 +11,15 @@
   },
   "crm_jig": {
    "api": 7,
-   "file": "crm-jig-1.13.0.zip",
+   "file": "crm-jig-1.14.0-dev.232.zip",
    "min_host": 687,
    "name": "CRM",
    "replaces": [
     "request_jig"
    ],
-   "sha256": "ece394e5aa75b4faeea498d1a52bbc7aae44b0dd8a8997ee847433b7f3bbf48a",
-   "version": "1.13.0"
+   "sha256": "7c2deb915bdced9ee48572c449c213e30063a9b03c26245e47c1c9b46ca790d7",
+   "source_sha256": "98ae08d22ecadf73cad429409dfd3815039a7707fb411202a54b7c9cacf7c165",
+   "version": "1.14.0-dev.232"
   },
   "documentation_jig": {
    "api": 3,
@@ -93,6 +94,6 @@
    "version": "1.1.2"
   }
  },
- "signature": "IrjfWNKlufC30YKCfjPd5I+ELYL8GZqFQfiTA89Jr6xiGBgMlsV/J/ffVV6P3eRgy/yovXhSGeq/WGmVTU7fBQ==",
- "signed_at": "2026-12-27T17:37:54Z"
+ "signature": "Pmc51PO9IhA9rB7wQuV6DcSHoHfWZvkJz04SoCE2DONnafVxpl/s2yIbjKZFVntFFy/OwghF3i41h+5IwCe/CA==",
+ "signed_at": "2026-12-27T17:41:52Z"
 }
