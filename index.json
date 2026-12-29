@@ -51,11 +51,12 @@
   },
   "payment_jig": {
    "api": 5,
-   "file": "payment-jig-1.8.3.zip",
+   "file": "payment-jig-1.8.4-dev.249.zip",
    "min_host": 638,
    "name": "Payments",
-   "sha256": "149c6fe4221430cebe99d66df74607ae6040487639c38dd31f534e39ccc19a12",
-   "version": "1.8.3"
+   "sha256": "202868601b8660b245ec7c863fa3c0140563a54812a550241ba90a489efa4e52",
+   "source_sha256": "0f4467c95a37c1ae8a4e8736cd0aabe0da2974adcca0ac32460eb19acd27edd5",
+   "version": "1.8.4-dev.249"
   },
   "printing_jig": {
    "api": 2,
@@ -87,13 +88,14 @@
   },
   "status_email_jig": {
    "api": 7,
-   "file": "status-email-jig-1.1.3.zip",
+   "file": "status-email-jig-1.1.4-dev.249.zip",
    "min_host": 686,
    "name": "Status Emails",
-   "sha256": "15fb0ff6e7a51d103e4634734501e9aa9fcec1288fd9ff99929554b781196a8d",
-   "version": "1.1.3"
+   "sha256": "b6aa35edf916c87dd3516bfef09e0383a003519944495b91463ce32bf990cd0c",
+   "source_sha256": "5f572cf5e1c02b6e6aae2b4ce9b24a69c9909a384cefc430ad7d599aec597c01",
+   "version": "1.1.4-dev.249"
   }
  },
- "signature": "OKZFJcTxVfWxyi/mS/j1ujrHMVTkeEjOYh2Q2fNdvUmwwuaZ1sTzYeTEigD038wlxYJTC2s4YXPN7SZtWehoAg==",
- "signed_at": "2026-12-28T04:20:31Z"
+ "signature": "ufcL/s6Rg+6X1w51utyLUl8QWrQ9HG7eY3NwgUXDLQ0uC6y6BwV55ooePImHbedCCh47AX+hoEnpdzIjXf1iBA==",
+ "signed_at": "2026-12-29T03:53:26Z"
 }
