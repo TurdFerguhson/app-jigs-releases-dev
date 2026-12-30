@@ -28,6 +28,14 @@
    "sha256": "6d2bc88eb401a3ad36202e56914701f5717cf108718063ff3131f90c0db59b98",
    "version": "1.1.5"
   },
+  "goals_jig": {
+   "api": 4,
+   "file": "goals-jig-1.0.0-dev.250.zip",
+   "name": "Goals",
+   "sha256": "a88b4e19a9cce95e1c118e7a4c6c045308a3a72ef207d6a6582afbfa7f5f0ab0",
+   "source_sha256": "30ff733459bf4232de25a77e5f772f94e942e73668fca3376f99b0406ea1f451",
+   "version": "1.0.0-dev.250"
+  },
   "label_jig": {
    "api": 3,
    "file": "label-jig-1.2.1.zip",
@@ -96,6 +104,6 @@
    "version": "1.1.4-dev.249"
   }
  },
- "signature": "ufcL/s6Rg+6X1w51utyLUl8QWrQ9HG7eY3NwgUXDLQ0uC6y6BwV55ooePImHbedCCh47AX+hoEnpdzIjXf1iBA==",
- "signed_at": "2026-12-29T03:53:26Z"
+ "signature": "ZVQivjUr4fi1NQlP0stl6vUQrI97zw7kJ+gf1whSsTR4QT1N4jR98xN6IWROZ5HFec+DYOKVDlkn+wp8B5aIAw==",
+ "signed_at": "2026-12-30T03:15:27Z"
 }
