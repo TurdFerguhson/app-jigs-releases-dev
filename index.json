@@ -87,12 +87,12 @@
   },
   "salon_jig": {
    "api": 7,
-   "file": "salon-jig-0.1.0-dev.255.zip",
+   "file": "salon-jig-0.1.0-dev.256.zip",
    "min_host": 687,
    "name": "Salon",
-   "sha256": "8d1639e89cab5e326636c9e96b27892a70dadaeb31ff07512f693f036e3f4e11",
-   "source_sha256": "04cd98e4f193392518cca0ccb170edc10f562447819bfd2d116cb5710f914c61",
-   "version": "0.1.0-dev.255"
+   "sha256": "94e22e1d1d5b5fb032b22f3696e8365a969692e9c5e61f7989e7acadd1751aac",
+   "source_sha256": "c00aa41083b10b92bc9d26214e03330e151bc3ca2dba0ef7a1c0b1857f06cc93",
+   "version": "0.1.0-dev.256"
   },
   "scheduling_jig": {
    "api": 3,
@@ -110,6 +110,6 @@
    "version": "1.1.4"
   }
  },
- "signature": "sHpAcdhtow9AtZCV9iWlIMGGa3cOhhDzEDO6STF2wOq0a6+AEhdrwpAmd5EtmpeJ3JJ/yqSMWAd1kdehb/aaBw==",
- "signed_at": "2027-01-01T18:44:41Z"
+ "signature": "uNqI0lsF4KNdjRKGi1q46dFqrqcauHGYlT//Lw3QbLhEKJFtJQ52NRbEnbJDGQOO8s9t3B+trg1r3EHP0mK2AA==",
+ "signed_at": "2027-01-01T18:47:40Z"
 }
